@@ -1,0 +1,21 @@
+{
+  "name": "twitter-api-bot",
+  "version": "1.0.0",
+  "description": "The X posting component of a bot built for on-chain Solana transaction updates.",
+  "main": "post.js",
+  "scripts": {
+    "start": "node post.js",
+    "check": "node --check config.js && node --check post.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^18.0.1",
+    "twitter-api-v2": "^1.29.1"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  }
+}
